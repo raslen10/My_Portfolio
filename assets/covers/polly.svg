@@ -18,7 +18,7 @@
   <g transform="translate(560,120) scale(1.05)"><g opacity=".9"><path d="M75 20 L145 58 L75 96 L5 58 Z" fill="#fff" opacity=".95"/><path d="M75 76 L145 114 L75 152 L5 114 Z" fill="#fff" opacity=".6"/><path d="M75 128 L145 166 L75 204 L5 166 Z" fill="#fff" opacity=".35"/></g></g>
   <g transform="translate(56,300)">
     <rect x="0" y="-46" width="203" height="30" rx="15" fill="#000" opacity=".28"/>
-    <text x="14" y="-25" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" letter-spacing="2" fill="#fff" opacity=".9">RAG / LANGGRAPH / MCP</text>
+    <text x="14" y="-25" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" letter-spacing="2" fill="#fff" opacity=".9">RAG / LANGGRAPH</text>
     <text x="0" y="24" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="52" font-weight="700" fill="#fff">POLLY</text>
     <text x="0" y="66" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#fff" opacity=".9">Hierarchical RAG Platform</text>
   </g>

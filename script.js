@@ -35,6 +35,32 @@ function toggleMenu() {
 
 /* ---------- Projects data ---------- */
 const projects = [
+  {
+    title: "RG Talent Lab: African Football Scouting Platform",
+    description:
+      "My own product, built solo: a scouting platform for Tunisian and other African leagues, with resumable scrapers, data-quality checks, role-based access and an interface in English, French and Arabic.",
+    image: "./assets/covers/talentlab.svg",
+    domain: "sport",
+    role: "ai-eng",
+    badge: "Own product",
+    pro: true,
+    github: "",
+    demo: "https://rg-talentlab-platform.vercel.app",
+    keywords: ["React", "TypeScript", "FastAPI", "Supabase", "Web Scraping"]
+  },
+  {
+    title: "AlpaTrade: AI Trading Research and Backtesting",
+    description:
+      "Equities research, backtesting and paper trading through web chat and CLI. I built agent features, the real-time financial news pipeline, multi-account support, and LLM usage and cost tracking.",
+    image: "./assets/covers/alpatrade.svg",
+    domain: "finance",
+    role: "ai-eng",
+    badge: "PredictiveLabs",
+    pro: true,
+    github: "",
+    demo: "https://alpatrade.chat",
+    keywords: ["LangGraph", "DeepAgents", "FastAPI", "PostgreSQL", "News Pipeline"]
+  },
   /* ---- Finance & trading (PredictiveLabs) ---- */
   {
     title: "Finespresso — Multi-Agent RL Trading Swarm",
@@ -78,9 +104,9 @@ const projects = [
 
   /* ---- LLM & AI agents ---- */
   {
-    title: "POLLY — Hierarchical RAG Marketing Platform",
+    title: "POLLY: Marketing Assistant for Financial Advisers",
     description:
-      "Hierarchical RAG pipeline (pgvector, HNSW indexing, chunking, embeddings, metadata) plus LangChain/LangGraph agents, packaged as an MCP server behind a compliance-aware AI marketing platform. Dockerised and deployed on Coolify (Hostinger VPS).",
+      "Multi-tenant agent platform with RAG over compliance-approved documents, text-to-SQL over several CRMs, and web, Telegram, WhatsApp and email channels.",
     image: "./assets/covers/polly.svg",
     domain: "llm",
     role: "ai-eng",
@@ -88,12 +114,12 @@ const projects = [
     pro: true,
     github: "",
     demo: "",
-    keywords: ["RAG", "pgvector", "HNSW", "LangGraph", "MCP Server", "Docker"]
+    keywords: ["RAG", "pgvector", "Text-to-SQL", "Multi-Agent", "CRM Integration", "Docker"]
   },
   {
-    title: "GPT-4-mini Supervised Fine-Tuning for a Digital Creator",
+    title: "GPT Mini Supervised Fine-Tuning for a Digital Creator",
     description:
-      "End-to-end supervised fine-tuning of GPT-4-mini for a production client use case: curated and formatted the training data, ran the fine-tuning job, and evaluated output against a target tone and topic set (brand deals, monetisation, mindset).",
+      "End-to-end supervised fine-tuning of an OpenAI GPT mini model for a production client use case: curated and formatted the training data, ran the fine-tuning job, and evaluated output against a target tone and topic set (brand deals, monetisation, mindset).",
     image: "./assets/covers/finetune.svg",
     domain: "llm",
     role: "ai-eng",
@@ -139,9 +165,9 @@ const projects = [
 
   /* ---- Health ---- */
   {
-    title: "Evely — Health Platform Rebuild & Funnel Analytics",
+    title: "Evely: AI Supplement Reports",
     description:
-      "Migrated evely.health from Next.js to FastHTML + FastAPI and from Vercel to a self-hosted Coolify/Hostinger stack, owning CI/CD. Redesigned onboarding and instrumented an Amplitude funnel dashboard — drop-off cut from 40% to 5–10%. Optimised the Gemini AI report feature and hardened Supabase RLS.",
+      "Live health-tech product that turns a user's profile into a personalised supplement report. I work on LLM routing and fallbacks, product matching and pricing, assistant memory, prompt versioning, regression testing and releases.",
     image: "./assets/covers/evely.svg",
     domain: "health",
     role: "ai-eng",
@@ -149,22 +175,22 @@ const projects = [
     pro: true,
     github: "",
     demo: "https://evely.health",
-    keywords: ["FastAPI", "FastHTML", "Gemini", "Amplitude", "PostgreSQL", "Supabase"]
+    keywords: ["LLM Routing", "FastAPI", "FastHTML", "PostgreSQL", "Supabase", "CI/CD"]
   },
 
   /* ---- Marketing ---- */
   {
-    title: "Tendly — Multi-Country Scraping Pipelines",
+    title: "Tendly: Tender Discovery and Bid Automation",
     description:
-      "Scheduled data-scraping pipelines covering 10+ countries, packaged as containers and deployed as GCP Cloud Run jobs with automated scheduling and monitoring.",
+      "Public tender ingestion across 10+ countries, with Playwright portal adapters, fault-tolerant scheduled jobs, document storage and an evidence-backed eligibility dashboard.",
     image: "./assets/covers/tendly.svg",
-    domain: "marketing",
+    domain: "others",
     role: "data-engineer",
     badge: "PredictiveLabs",
     pro: true,
     github: "",
-    demo: "",
-    keywords: ["Web Scraping", "GCP Cloud Run", "Scheduling", "Docker", "Python"]
+    demo: "https://tendly.dev",
+    keywords: ["Playwright", "PostgreSQL", "GCP Cloud Run", "ETL", "AI Assistant"]
   },
   {
     title: "Bank Marketing Data Cleaning Project",
@@ -441,10 +467,10 @@ renderProjects(projects);
   const el = document.getElementById("typewriter");
   if (!el) return;
   const phrases = [
-    "LLM Fine-Tuning",
-    "Multi-Agent Reinforcement Learning",
-    "RAG & LangGraph Agents",
-    "MLOps on AWS & GCP",
+    "LLM Agents & RAG",
+    "Data Pipelines",
+    "Production Delivery",
+    "Applied Machine Learning",
     "Football Data Science"
   ];
   let phrase = 0, char = 0, deleting = false;
